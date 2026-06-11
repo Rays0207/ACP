@@ -1,0 +1,57 @@
+Prompt 1:
+How did you store multiple graphical objects like lines, rectangles, triangles, and circles in a single program?
+
+Response:
+I learned that structures can be used to store information about different shapes. In my project, I created an Object structure containing fields such as coordinates, dimensions, radius, type, and ID. An array of structures was used to store multiple objects, making it easy to manage and redraw them whenever required.
+Prompt 2:
+Why did you use a unique ID for every object drawn on the canvas?
+
+Response:
+Each object is assigned a unique ID using the nextID variable. This helps in identifying a specific object when the user wants to modify or delete it. Without unique IDs, it would be difficult to distinguish between multiple shapes of the same type.
+
+Prompt 3:
+What is the purpose of the canvas array in your project?
+
+Response:
+The canvas acts as a drawing area where shapes are displayed using characters. It is implemented as a two-dimensional character array. Initially, all positions contain underscores, and whenever a shape is drawn, those positions are replaced with asterisks.
+
+Prompt 4:
+What did you learn about nested loops from this project?
+
+Response:
+I learned that nested loops are very useful for working with two-dimensional arrays. They are used to initialize the canvas, display it on the screen, and draw shapes such as rectangles and circles by visiting each row and column.
+
+Prompt 5:
+How does the rectangle drawing function work?
+
+Response:
+The rectangle drawing function takes the starting position, width, and height as input. Using nested loops, it fills the specified area with asterisks. Boundary checks are performed to ensure the drawing remains inside the canvas.
+Prompt 6:
+What role does the redrawAll() function play in the program?
+
+Response:
+The redrawAll() function refreshes the entire canvas. It first clears the canvas and then redraws every stored object from the objects array. This is especially useful after modifying or deleting an object.
+
+Prompt 7:
+How did you implement object deletion?
+
+Response:
+When the user enters an object ID, the program searches for that object in the array. If found, all subsequent objects are shifted one position to the left, reducing the count of stored objects. The canvas is then redrawn to reflect the change.
+
+Prompt 8:
+What did you learn about switch-case statements in this project?
+
+Response:
+The switch-case statement helped organize the menu-driven program. Depending on the user's choice, the program calls the appropriate function such as drawing a shape, modifying an object, deleting an object, or displaying the canvas.
+
+Prompt 9:
+How is a circle represented in the graphics editor?
+
+Response:
+The circle is drawn using its center coordinates and radius. The program checks every point on the canvas and calculates its distance from the center. If the point lies within the radius, it is marked as part of the circle.
+
+Prompt 10:
+What programming concepts did you strengthen through this mini project?
+
+Response:
+This project helped me improve my understanding of structures, arrays, functions, loops, conditional statements, switch-case menus, and basic graphics concepts. I also learned how to manage multiple objects dynamically and update the display whenever changes are made.
